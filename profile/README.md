@@ -8,6 +8,7 @@ We build small, tested kits that let AI assistants hand routine work (lookup, so
 
 | Kit | Name | What it does | Status |
 |---|---|---|---|
+| KIT-000 | [Kit template](https://github.com/mavis-studios/kit-template) | The starting point for every new kit | Template |
 | KIT-001 | [Offload](https://github.com/mavis-studios/offload) | Local lookup, local decisions and file conversion for Claude Code | Alpha |
 
 ## How we work
