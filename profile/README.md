@@ -11,7 +11,7 @@ We build small, tested kits that let AI assistants hand routine work (lookup, so
 | Kit | Name | What it does | Latest version | Status |
 |---|---|---|---|---|
 | KIT-000 | [Kit template](https://github.com/mavis-studios/kit-template) | The starting point for every new kit | (template) | Template |
-| KIT-001 | [Offload](https://github.com/mavis-studios/offload) | Local lookup, sorting, searching and file conversion for Claude Code, plus a split-column viewer and a conversation compactor | [**v0.2.0**](https://github.com/mavis-studios/offload/releases/tag/KIT-001-v0.2.0) (2026-12-07) | Alpha |
+| KIT-001 | [Offload](https://github.com/mavis-studios/offload) | Local lookup, sorting, searching and file conversion for Claude Code, plus a split-column viewer and a conversation compactor | [**v0.2.1**](https://github.com/mavis-studios/offload/releases/tag/KIT-001-v0.2.1) (2026-12-08) | Alpha |
 
 ## How we work
 
