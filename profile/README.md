@@ -1,3 +1,5 @@
+<p align="center"><img src="mavis-studios-mark.svg" width="96" alt="Mavis Studios logo"></p>
+
 # Mavis Studios
 
 **Open tools that keep routine work local.**
