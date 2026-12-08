@@ -1,0 +1,30 @@
+name: Bug report
+description: Something did not work as the docs say.
+labels: ["bug"]
+body:
+  - type: input
+    id: kit
+    attributes:
+      label: Kit and version
+      description: For example, KIT-001 Offload v0.1.0 (see KIT.json).
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Error text or kit-check report
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and tool versions
+      description: For example, Windows 11, Ollama 0.40.21, uv 0.13.
+    validations:
+      required: true

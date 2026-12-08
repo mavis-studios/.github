@@ -1,0 +1,24 @@
+name: Test result
+description: Share how a kit performed on your machine or your data.
+labels: ["test-result"]
+body:
+  - type: input
+    id: kit
+    attributes:
+      label: Kit and version
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Hardware, operating system, tool versions and the kind of data (no confidential content).
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Numbers if you have them (accuracy, time, memory), and how you measured them.
+    validations:
+      required: true
